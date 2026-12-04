@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#dfe6de"/>
+<rect x="380" y="180" width="330" height="190" rx="20" fill="#f8f6f1" stroke="#29312c" stroke-width="7"/>
+<rect x="310" y="300" width="110" height="70" rx="14" fill="#29312c"/>
+<circle cx="365" cy="390" r="35" fill="#202020"/>
+<circle cx="650" cy="390" r="35" fill="#202020"/>
+<path d="M120 370 C150 300 190 285 240 300 C290 315 320 350 315 410 L270 410 C275 370 255 345 225 340 C190 335 170 355 160 390 Z" fill="#6a4938"/>
+<circle cx="255" cy="290" r="26" fill="#6a4938"/>
+<text x="450" y="500" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#29312c">Local Transport</text>
+</svg>
